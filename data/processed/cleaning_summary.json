@@ -1,0 +1,16 @@
+{
+    "raw_rows": 340249,
+    "duplicate_rows_removed": 3702,
+    "test_rows_removed": 917,
+    "raw_utc_timestamp_rows": 102224,
+    "rows_after_deduplication_and_test_removal": 335647,
+    "delivered_orders": 316981,
+    "refund_rows": 10005,
+    "cancelled_orders": 8661,
+    "city_names_after_standardization": [
+        "Bengaluru",
+        "Gurugram",
+        "Hyderabad",
+        "Mumbai"
+    ]
+}
